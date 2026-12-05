@@ -4,6 +4,10 @@ ESILV Programming for Data Science. Team lead and repository owner: Aurélien Gu
 
 We use the NOAA Storm Events Database to study hail, thunderstorm wind and tornadoes in Texas. The extract contains 35,959 local reports in 4,848 episodes. One storm episode can generate several reports across counties. We count reports to describe local damage and episodes to study co-occurrence and seasonality.
 
+Focusing on Texas allows us to compare the same region across two eight-year periods. Combining states with different peak months could make the storm season appear longer.
+
+[Project notebook](Guillout--Lacomblez_notebook.ipynb) | [Interactive dashboard](Guillout--Lacomblez_dashboard.html)
+
 ## Findings
 
 | Question | Method and finding |
@@ -19,3 +23,8 @@ The notebook follows the Knowledge Discovery in Databases (KDD) process: select 
 
 [NOAA Storm Events annual CSV archives](https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/) · [NOAA field definitions](https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/Storm-Data-Bulk-csv-Format.pdf)
 
+## Bonus: inflation-adjusted property damage
+
+The second dataset contains 16 annual US Consumer Price Index (CPI-U) values, one for each year from 2010 to 2025. The notebook audits the second dataset and joins each report to its annual index. Hail accounts for 70.82% of nominal losses and 70.57% in 2025 dollars (-0.25 percentage points). Hail ranks first after adjustment.
+
+[BLS annual index table](https://www.bls.gov/pir/spm/spm_chart_2025data.htm)
